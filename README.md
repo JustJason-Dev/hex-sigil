@@ -6,7 +6,7 @@ Install folder in resources and add `ensure hex-sigils` to server.cfg.
 Designs: pentagram, hexagram, double diamond, seven-point star, hexagonal seal, eight-point star.
 Colors: red, orange, yellow, green, blue, purple, pink, black, white.
 Config.lua controls radius, thickness (meters), opacity, lifetime, limits and rendering distance.
-Uses native DrawPoly geometry, not particles or actual emissive lights. Best on flat outdoor surfaces; slopes and interiors may clip or fail ground detection. Not live-tested in FiveM. Dense scenes may increase client rendering cost.
+Uses native DrawPoly geometry, not particles or actual emissive lights. Best on flat outdoor surfaces; slopes and interiors may clip or fail ground detection. Dense scenes may increase client rendering cost.
 
 ## Full design list
 1. Pentagram
